@@ -2099,6 +2099,42 @@
       "author": "elias0esmail",
       "requireRoot": false,
       "publishedAt": "30-10-2026"
+    },
+    {
+      "id": "0176",
+      "name": "Solana Dip Sniper",
+      "description": "Pure-Python Solana bot that buys token dips and auto-sells at a take-profit target via Jupiter.",
+      "category": "Utilities & Dev",
+      "install": "pkg install -y python\npip install solana-termux-bots\nread -rsp 'Private key (hidden): ' SOL_PRIVATE_KEY && export SOL_PRIVATE_KEY\nread -rsp 'Jupiter API key (hidden): ' JUP_API_KEY && export JUP_API_KEY\nexport DRY_RUN=1\nsol-dip-sniper",
+      "thumbnail": "",
+      "repo": "https://github.com/tata870333-sudo/solana-dip-sniper-python",
+      "author": "tata870333-sudo",
+      "requireRoot": false,
+      "publishedAt": "02-12-2026"
+    },
+    {
+      "id": "0177",
+      "name": "Solana Auto DCA",
+      "description": "Pure-Python Solana bot that buys any token on a fixed schedule (dollar-cost averaging) via Jupiter.",
+      "category": "Utilities & Dev",
+      "install": "pkg install -y python\npip install solana-termux-bots\nread -rsp 'Private key (hidden): ' SOL_PRIVATE_KEY && export SOL_PRIVATE_KEY\nread -rsp 'Jupiter API key (hidden): ' JUP_API_KEY && export JUP_API_KEY\nexport DRY_RUN=1\nsol-dca",
+      "thumbnail": "",
+      "repo": "https://github.com/tata870333-sudo/solana-auto-dca-python",
+      "author": "tata870333-sudo",
+      "requireRoot": false,
+      "publishedAt": "02-12-2026"
+    },
+    {
+      "id": "0178",
+      "name": "Solana Copy Trader",
+      "description": "Pure-Python Solana bot that copies another wallet's token buys and sells via Jupiter.",
+      "category": "Utilities & Dev",
+      "install": "pkg install -y python\npip install solana-termux-bots\nread -rsp 'Private key (hidden): ' SOL_PRIVATE_KEY && export SOL_PRIVATE_KEY\nread -rsp 'Jupiter API key (hidden): ' JUP_API_KEY && export JUP_API_KEY\nexport TARGET_WALLET=wallet_to_copy DRY_RUN=1\nsol-copy-trader",
+      "thumbnail": "",
+      "repo": "https://github.com/tata870333-sudo/solana-copy-trader-python",
+      "author": "tata870333-sudo",
+      "requireRoot": false,
+      "publishedAt": "02-12-2026"
     }
   ]
 }
