@@ -2135,6 +2135,18 @@
       "author": "tata870333-sudo",
       "requireRoot": false,
       "publishedAt": "02-12-2026"
+    },
+    {
+      "id": "0179",
+      "name": "drawercli-aurora-rs",
+      "description": "Terminal app drawer with icons for Termux:Float, launched as your login shell",
+      "category": "TUI Apps",
+      "install": "pkg install rust fzf curl\ncurl -sL https://luisadha.github.io/drawercli-aurora | sh\ncargo install --git https://github.com/luisadha/drawercli-aurora-rs\n$HOME/.cargo/bin/drawercli-aurora-rs",
+      "thumbnail": "",
+      "repo": "https://github.com/luisadha/drawercli-aurora-rs",
+      "author": "luisadha",
+      "requireRoot": false,
+      "publishedAt": "13-12-2026"
     }
   ]
 }
