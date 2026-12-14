@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-14",
   "stats": {
     "0001": {
       "forks": 2349,
@@ -9,7 +9,7 @@
       "lastUpdated": 1793427702000
     },
     "0002": {
-      "forks": 403,
+      "forks": 402,
       "issues": 6,
       "pullRequests": 4,
       "license": "GPL-3.0",
@@ -72,28 +72,28 @@
       "lastUpdated": 1469521058000
     },
     "0013": {
-      "forks": 505,
+      "forks": 504,
       "issues": 14,
       "pullRequests": 0,
       "license": "GPL-3.0",
       "lastUpdated": 1746694836000
     },
     "0014": {
-      "forks": 6499,
+      "forks": 6502,
       "issues": 525,
       "pullRequests": 87,
       "license": "GPL-3.0",
       "lastUpdated": 1724228082000
     },
     "0015": {
-      "forks": 1460,
+      "forks": 1461,
       "issues": 4,
       "pullRequests": 2,
       "license": "BSD-3-Clause",
       "lastUpdated": 1779283272000
     },
     "0016": {
-      "forks": 851,
+      "forks": 852,
       "issues": 127,
       "pullRequests": 17,
       "license": null,
@@ -142,7 +142,7 @@
       "lastUpdated": 1553607220000
     },
     "0024": {
-      "forks": 970,
+      "forks": 969,
       "issues": 31,
       "pullRequests": 0,
       "license": "MIT",
@@ -177,7 +177,7 @@
       "lastUpdated": 1789054246000
     },
     "0029": {
-      "forks": 1491,
+      "forks": 1490,
       "issues": 0,
       "pullRequests": 0,
       "license": "NOASSERTION",
@@ -198,11 +198,11 @@
       "lastUpdated": 1777989746000
     },
     "0032": {
-      "forks": 941,
+      "forks": 940,
       "issues": 0,
       "pullRequests": 0,
       "license": "NOASSERTION",
-      "lastUpdated": 1797151639000
+      "lastUpdated": 1797227336000
     },
     "0033": {
       "forks": 97,
@@ -276,10 +276,10 @@
     },
     "0043": {
       "forks": 6484,
-      "issues": 16,
-      "pullRequests": 1,
+      "issues": 15,
+      "pullRequests": 0,
       "license": "NOASSERTION",
-      "lastUpdated": 1796808155000
+      "lastUpdated": 1797164860000
     },
     "0044": {
       "forks": 296,
@@ -317,21 +317,21 @@
       "lastUpdated": 1690748153000
     },
     "0049": {
-      "forks": 1028,
+      "forks": 1027,
       "issues": 56,
       "pullRequests": 14,
       "license": "GPL-2.0",
       "lastUpdated": 1775144604000
     },
     "0050": {
-      "forks": 1398,
+      "forks": 1397,
       "issues": 119,
       "pullRequests": 38,
       "license": "GPL-2.0",
       "lastUpdated": 1769009500000
     },
     "0051": {
-      "forks": 1365,
+      "forks": 1366,
       "issues": 255,
       "pullRequests": 9,
       "license": null,
@@ -429,11 +429,11 @@
       "lastUpdated": 1715431162000
     },
     "0069": {
-      "forks": 13916,
+      "forks": 13934,
       "issues": 455,
       "pullRequests": 329,
       "license": "MIT",
-      "lastUpdated": 1797138873000
+      "lastUpdated": 1797225418000
     },
     "0070": {
       "forks": 133,
@@ -450,14 +450,14 @@
       "lastUpdated": 1698477025000
     },
     "0072": {
-      "forks": 63,
+      "forks": 64,
       "issues": 9,
       "pullRequests": 1,
       "license": null,
       "lastUpdated": 1601594610000
     },
     "0073": {
-      "forks": 336,
+      "forks": 335,
       "issues": 6,
       "pullRequests": 2,
       "license": "MIT",
@@ -471,7 +471,7 @@
       "lastUpdated": 1640292481000
     },
     "0075": {
-      "forks": 970,
+      "forks": 969,
       "issues": 14,
       "pullRequests": 14,
       "license": "GPL-3.0",
@@ -548,7 +548,7 @@
       "lastUpdated": 1745657226000
     },
     "0086": {
-      "forks": 2865,
+      "forks": 2870,
       "issues": 151,
       "pullRequests": 38,
       "license": null,
@@ -618,7 +618,7 @@
       "lastUpdated": 1616853830000
     },
     "0096": {
-      "forks": 138,
+      "forks": 139,
       "issues": 25,
       "pullRequests": 5,
       "license": "NOASSERTION",
@@ -688,9 +688,9 @@
       "lastUpdated": 1760423237000
     },
     "0107": {
-      "forks": 905,
-      "issues": 7,
-      "pullRequests": 0,
+      "forks": 907,
+      "issues": 8,
+      "pullRequests": 1,
       "license": "GPL-3.0",
       "lastUpdated": 1797106435000
     },
@@ -702,35 +702,35 @@
       "lastUpdated": 1750275367000
     },
     "0109": {
-      "forks": 1457,
+      "forks": 1459,
       "issues": 242,
       "pullRequests": 39,
       "license": "GPL-3.0",
       "lastUpdated": 1745889301000
     },
     "0110": {
-      "forks": 471,
+      "forks": 470,
       "issues": 1,
       "pullRequests": 0,
       "license": "NOASSERTION",
       "lastUpdated": 1796388228000
     },
     "0111": {
-      "forks": 874,
-      "issues": 28,
+      "forks": 875,
+      "issues": 27,
       "pullRequests": 16,
       "license": "GPL-3.0",
-      "lastUpdated": 1797160132000
+      "lastUpdated": 1797209875000
     },
     "0112": {
-      "forks": 1068,
+      "forks": 1069,
       "issues": 309,
       "pullRequests": 62,
       "license": null,
       "lastUpdated": 1796626626000
     },
     "0113": {
-      "forks": 539,
+      "forks": 540,
       "issues": 48,
       "pullRequests": 0,
       "license": "GPL-3.0",
@@ -751,9 +751,9 @@
       "lastUpdated": 1623507566000
     },
     "0116": {
-      "forks": 266,
-      "issues": 1,
-      "pullRequests": 0,
+      "forks": 267,
+      "issues": 2,
+      "pullRequests": 1,
       "license": "GPL-3.0",
       "lastUpdated": 1789735523000
     },
@@ -800,7 +800,7 @@
       "lastUpdated": 1703349597000
     },
     "0123": {
-      "forks": 109,
+      "forks": 110,
       "issues": 11,
       "pullRequests": 2,
       "license": "MIT",
@@ -821,8 +821,8 @@
       "lastUpdated": 1688080589000
     },
     "0128": {
-      "forks": 361,
-      "issues": 96,
+      "forks": 363,
+      "issues": 103,
       "pullRequests": 19,
       "license": "GPL-3.0",
       "lastUpdated": 1795627360000
@@ -877,11 +877,11 @@
       "lastUpdated": 1792897512000
     },
     "0136": {
-      "forks": 397,
+      "forks": 396,
       "issues": 77,
       "pullRequests": 19,
       "license": "MIT",
-      "lastUpdated": 1796868715000
+      "lastUpdated": 1797214461000
     },
     "0137": {
       "forks": 839,
@@ -892,10 +892,10 @@
     },
     "0139": {
       "forks": 524,
-      "issues": 237,
-      "pullRequests": 25,
+      "issues": 225,
+      "pullRequests": 16,
       "license": "GPL-2.0",
-      "lastUpdated": 1793188587000
+      "lastUpdated": 1797221598000
     },
     "0140": {
       "forks": 130,
@@ -905,18 +905,18 @@
       "lastUpdated": 1795981047000
     },
     "0141": {
-      "forks": 677,
-      "issues": 382,
-      "pullRequests": 112,
+      "forks": 678,
+      "issues": 384,
+      "pullRequests": 114,
       "license": "GPL-2.0",
       "lastUpdated": 1796838771000
     },
     "0142": {
-      "forks": 2236,
-      "issues": 595,
-      "pullRequests": 265,
+      "forks": 2240,
+      "issues": 599,
+      "pullRequests": 269,
       "license": "Apache-2.0",
-      "lastUpdated": 1797103672000
+      "lastUpdated": 1797177214000
     },
     "0143": {
       "forks": 106,
@@ -926,25 +926,25 @@
       "lastUpdated": 1724040182000
     },
     "0144": {
-      "forks": 256,
-      "issues": 421,
-      "pullRequests": 26,
+      "forks": 257,
+      "issues": 422,
+      "pullRequests": 27,
       "license": "MIT",
       "lastUpdated": 1797160606000
     },
     "0145": {
-      "forks": 942,
+      "forks": 944,
       "issues": 902,
       "pullRequests": 157,
       "license": "GPL-3.0",
       "lastUpdated": 1795716021000
     },
     "0146": {
-      "forks": 3379,
-      "issues": 339,
-      "pullRequests": 63,
+      "forks": 3383,
+      "issues": 335,
+      "pullRequests": 61,
       "license": "MIT",
-      "lastUpdated": 1797161049000
+      "lastUpdated": 1797248483000
     },
     "0147": {
       "forks": 21,
@@ -954,16 +954,16 @@
       "lastUpdated": 1791918223000
     },
     "0148": {
-      "forks": 659,
-      "issues": 149,
-      "pullRequests": 46,
+      "forks": 660,
+      "issues": 146,
+      "pullRequests": 43,
       "license": null,
-      "lastUpdated": 1797154637000
+      "lastUpdated": 1797233855000
     },
     "0149": {
-      "forks": 401,
-      "issues": 262,
-      "pullRequests": 23,
+      "forks": 402,
+      "issues": 267,
+      "pullRequests": 25,
       "license": null,
       "lastUpdated": 1796732428000
     },
@@ -989,49 +989,49 @@
       "lastUpdated": 1665194560000
     },
     "0153": {
-      "forks": 4105,
-      "issues": 151,
-      "pullRequests": 103,
+      "forks": 4106,
+      "issues": 209,
+      "pullRequests": 151,
       "license": "MIT",
-      "lastUpdated": 1797023560000
+      "lastUpdated": 1797249042000
     },
     "0154": {
       "forks": 597,
-      "issues": 2,
-      "pullRequests": 0,
+      "issues": 3,
+      "pullRequests": 1,
       "license": "MIT",
       "lastUpdated": 1797158990000
     },
     "0155": {
-      "forks": 1694,
-      "issues": 4,
+      "forks": 1693,
+      "issues": 5,
       "pullRequests": 3,
       "license": "MIT",
       "lastUpdated": 1797013097000
     },
     "0156": {
-      "forks": 1269,
-      "issues": 10,
-      "pullRequests": 3,
+      "forks": 1270,
+      "issues": 21,
+      "pullRequests": 8,
       "license": "MIT",
-      "lastUpdated": 1797072462000
+      "lastUpdated": 1797247182000
     },
     "0157": {
-      "forks": 763,
-      "issues": 4,
-      "pullRequests": 4,
+      "forks": 762,
+      "issues": 10,
+      "pullRequests": 7,
       "license": "MIT",
-      "lastUpdated": 1797013716000
+      "lastUpdated": 1797229209000
     },
     "0158": {
       "forks": 1154,
-      "issues": 19,
-      "pullRequests": 13,
+      "issues": 18,
+      "pullRequests": 12,
       "license": "MIT",
-      "lastUpdated": 1797013136000
+      "lastUpdated": 1797196547000
     },
     "0159": {
-      "forks": 533,
+      "forks": 532,
       "issues": 33,
       "pullRequests": 9,
       "license": "MIT",
@@ -1045,35 +1045,35 @@
       "lastUpdated": 1714542044000
     },
     "0161": {
-      "forks": 2230,
+      "forks": 2232,
       "issues": 273,
       "pullRequests": 69,
       "license": "NOASSERTION",
-      "lastUpdated": 1797138835000
+      "lastUpdated": 1797224750000
     },
     "0162": {
-      "forks": 873,
+      "forks": 872,
       "issues": 25,
       "pullRequests": 5,
       "license": "AGPL-3.0",
       "lastUpdated": 1740048736000
     },
     "0163": {
-      "forks": 344,
+      "forks": 343,
       "issues": 3,
       "pullRequests": 2,
       "license": "MIT",
-      "lastUpdated": 1797088215000
+      "lastUpdated": 1797216217000
     },
     "0164": {
       "forks": 170,
-      "issues": 16,
-      "pullRequests": 2,
+      "issues": 20,
+      "pullRequests": 5,
       "license": "MIT",
-      "lastUpdated": 1796934974000
+      "lastUpdated": 1797239031000
     },
     "0165": {
-      "forks": 113,
+      "forks": 112,
       "issues": 8,
       "pullRequests": 4,
       "license": "MIT",
@@ -1095,8 +1095,8 @@
     },
     "0168": {
       "forks": 1649,
-      "issues": 244,
-      "pullRequests": 80,
+      "issues": 245,
+      "pullRequests": 81,
       "license": "MIT",
       "lastUpdated": 1790413088000
     },
@@ -1108,11 +1108,11 @@
       "lastUpdated": 1796875382000
     },
     "0170": {
-      "forks": 2467,
-      "issues": 30,
-      "pullRequests": 14,
+      "forks": 2466,
+      "issues": 26,
+      "pullRequests": 10,
       "license": null,
-      "lastUpdated": 1796357270000
+      "lastUpdated": 1797228408000
     },
     "0171": {
       "forks": 319,
@@ -1122,7 +1122,7 @@
       "lastUpdated": 1634003080000
     },
     "0172": {
-      "forks": 218,
+      "forks": 219,
       "issues": 9,
       "pullRequests": 7,
       "license": "MIT",
