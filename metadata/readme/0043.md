@@ -9,6 +9,12 @@ Screenshots
 
 ![Screenshot](https://raw.github.com/wiki/sqlmapproject/sqlmap/images/sqlmap_screenshot.png)
 
+The same target in the graphical user interface, which opens in the web browser (new in version 2.0):
+
+    python sqlmap.py --gui
+
+![Graphical user interface](https://raw.github.com/wiki/sqlmapproject/sqlmap/images/sqlmap_gui_findings.png)
+
 You can visit the [collection of screenshots](https://github.com/sqlmapproject/sqlmap/wiki/Screenshots) demonstrating some of the features on the wiki.
 
 Installation
@@ -32,6 +38,14 @@ To get a list of basic options and switches use:
 To get a list of all options and switches use:
 
     python sqlmap.py -hh
+
+To use the graphical user interface (in the web browser) use:
+
+    python sqlmap.py --gui
+
+To use the textual user interface (inside of the terminal) use:
+
+    python sqlmap.py --tui
 
 You can find a sample run [here](https://asciinema.org/a/46601).
 To get an overview of sqlmap capabilities, a list of supported features, and a description of all options and switches, along with examples, you are advised to consult the [user's manual](https://github.com/sqlmapproject/sqlmap/wiki/Usage).
